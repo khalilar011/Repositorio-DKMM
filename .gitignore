@@ -5,3 +5,7 @@ __pycache__/
 .metastore_db/
 derby.log
 *.log
+*.crc
+_SUCCESS
+*.crc
+_SUCCESS
